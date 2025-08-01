@@ -1,0 +1,321 @@
+---
+
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Flowly – Workflow Automation</title>
+    <link rel="icon" href="../../public/images/favicon.svg" type="image/svg" />
+    <link href="/bootstrap.min.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Flowly</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#features">Features</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#pricing">Pricing</a>
+            </li>
+            <li class="nav-item">
+               <a class="nav-link" href="/contact">Contact</a>
+            <li class="nav-item">
+              <a
+                class="btn btn-primary ms-3 rounded-pill"
+                style="background-color: #64258e ; border-color:#64258e"
+                href="#signup">Get Started</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section
+      class="text-center text-white position-relative"
+      style="height: 300px;"
+    >
+      <video
+        autoplay
+        muted
+        loop
+        playsinline
+        class="position-absolute w-100 h-100"
+        style="object-fit: cover; top: 0; left: 0; z-index: 1;"
+      >
+        <source src="/images/bubble-video.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+
+      <div
+        class="container position-relative"
+        style="z-index: 2; padding-top: 80px;"
+      >
+        <h1 class="display-4 fw-bold">Automate Your Workflow Effortlessly</h1>
+        <p class="lead mb-4">
+          Flowly helps small teams save time by automating repetitive tasks — no
+          code needed.
+        </p>
+        <a
+          href="#signup"
+          class="btn btn-lg btn-light rounded-pill text-white"
+          style="background-color: #64258e; border-color:#64258e;"
+          >Get Started Free</a
+        >
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="py-5">
+      <div class="container">
+        <h2 class="mb-4 text-center">Features</h2>
+        <div class="row g-4">
+          <div class="col-md-4 text-center">
+            <div
+              class="p-4 border rounded shadow-lg h-100"
+              style="background-color: #64258e; color: white;"
+            >
+              <svg
+                class="mb-3"
+                width="40"
+                height="40"
+                fill="currentColor"
+                viewBox="0 0 16 16"
+                ><path d="M8 0a8 8 0 1 0 8 8A8 8 0 0 0 8 0z"></path></svg
+              >
+              <h5>Easy Integration</h5>
+              <p>
+                Connect your favorite apps in minutes with our simple drag &
+                drop interface.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4 text-center">
+            <div class="p-4 border rounded shadow-sm h-100">
+              <svg
+                class="mb-3"
+                width="40"
+                height="40"
+                fill="currentColor"
+                viewBox="0 0 16 16"><path d="M4 0h8v16H4z"></path></svg
+              >
+              <h5>Automate Tasks</h5>
+              <p>
+                Save hours every week by automating manual workflows and
+                repetitive tasks.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4 text-center">
+            <div
+              class="p-4 border rounded shadow-sm h-100"
+              style="background-color: #64258e; color: white;"
+            >
+              <svg
+                class="mb-3"
+                width="40"
+                height="40"
+                fill="currentColor"
+                viewBox="0 0 16 16"><circle cx="8" cy="8" r="8"></circle></svg
+              >
+              <h5>Team Collaboration</h5>
+              <p>
+                Work seamlessly with your team and track progress in real-time
+                dashboards.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <style>
+  /* Change hover for all outline-primary buttons in pricing */
+  #pricing .btn-outline-primary:hover {
+    background-color: #64258e !important;
+    color: white !important;
+    border-color: #64258e !important;
+  }
+</style>
+
+    <!-- Pricing -->
+    <section
+      id="pricing"
+      class="py-5 text-white"
+      style="
+    background-image: url('/images/pricing-background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;"
+    >
+      <div class="container">
+        <h2 class="mb-4 text-center text-white">Pricing</h2>
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-3">
+            <div class="card h-100 text-center shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title">Free</h5>
+                <p class="card-text display-4">$0</p>
+                <p>For individuals starting out</p>
+                <ul class="list-unstyled">
+                  <li>Basic integrations</li>
+                  <li>Up to 3 workflows</li>
+                  <li>Email support</li>
+                </ul>
+                <a
+                  href="#signup"
+                  class="btn btn-outline-primary rounded-pill"
+                  style="border-color:#64258e; color:#64258e;">Sign Up</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div
+              class="card h-100 text-center shadow-sm"
+              style="border-color:#64258e"
+            >
+              <div class="card-body">
+                <h5 class="card-title">Pro</h5>
+                <p class="card-text display-4">
+                  $15<span class="fs-6">/mo</span>
+                </p>
+                <p>For growing teams</p>
+                <ul class="list-unstyled">
+                  <li>Unlimited workflows</li>
+                  <li>Priority support</li>
+                  <li>Advanced analytics</li>
+                </ul>
+                <a
+                  href="#signup"
+                  class="btn btn-primary rounded-pill"
+                  style="background-color: #64258e; border-color: #64258e;"
+                  >Get Started</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card h-100 text-center shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title">Enterprise</h5>
+                <p class="card-text display-4">Custom</p>
+                <p>For large organizations</p>
+                <ul class="list-unstyled">
+                  <li>Custom integrations</li>
+                  <li>Dedicated support</li>
+                  <li>Service-level agreements</li>
+                </ul>
+                <a
+                  href="#contact"
+                  class="btn btn-outline-primary rounded-pill"
+                  style="border-color:#64258e; color:#64258e">Contact Us</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+	<section class=" bg-light text-center" style="padding-top: 6rem; padding-bottom: 6rem;">
+  <div class="container">
+    <h2 class="mb-4">Trusted by teams around the world</h2>
+    <div class="row">
+      <div class="col-md-3 col-6 mb-4">
+        <h3 class="display-5 fw-bold text-black counter" data-target="1000">0</h3>
+        <p>Grateful Users</p>
+      </div>
+      <div class="col-md-3 col-6 mb-4">
+        <h3 class="display-5 fw-bold counter" data-target="25000">0</h3>
+        <p>Tasks Automated</p>
+      </div>
+      <div class="col-md-3 col-6 mb-4">
+        <h3 class="display-5 fw-bold counter" data-target="99.9">0</h3>
+        <p>Uptime</p>
+      </div>
+      <div class="col-md-3 col-6 mb-4">
+        <h3 class="display-5 fw-bold counter" data-target="120">0</h3>
+        <p>Integrations</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section id="signup" class="py-5 text-center position-relative" style="min-height: 200px; overflow: hidden;">
+  <!-- Video fills the section -->
+  <video
+    autoplay
+    muted
+    loop
+    playsinline
+    class="position-absolute top-0 start-0 w-100 h-100"
+    style="object-fit: cover; z-index: 1;"
+  >
+    <source src="/images/bubble-video.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- Content sits above video -->
+  <div class="position-relative z-2" style="padding-top: 30px;">
+    <div class="container text-white">
+      <h2 class="mb-4">Ready to automate your workflow?</h2>
+      <a
+        href="#"
+        class="btn btn-lg btn-primary rounded-pill"
+        style="background-color: #64258e; border-color: #64258e;"
+      >Start Your Free Trial</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer BELOW video section -->
+<footer class="py-4 bg-dark text-white text-center">
+  <div class="container">
+    <p>© 2025 Flowly. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  const counters = document.querySelectorAll('.counter');
+
+  counters.forEach(counter => {
+    const target = Number(counter.getAttribute('data-target') || '0');
+    const duration = 2000; // total duration in ms
+    const increment = target / (duration / 16); // ~60fps
+    let current = 0;
+
+    const update = () => {
+      current += increment;
+      if (current < target) {
+        counter.textContent = Math.floor(current).toLocaleString();
+        requestAnimationFrame(update);
+      } else {
+        counter.textContent = target.toLocaleString();
+      }
+    };
+
+    update();
+  });
+</script>
+

@@ -1,0 +1,56 @@
+---
+import Layout from '../layout.astro';
+---
+
+<Layout>
+  <!-- Contact Section with background image -->
+  <section
+    class="py-5 text-white"
+    style="
+      background-image: url('/images/bubbles.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    "
+  >
+    <div class="container" style="background-color: rgba(0,0,0,0.6); padding: 2rem; border-radius: 0.5rem;">
+    
+
+  <a href="/" class="btn btn-secondary rounded-pill ms-3" style="background-color: #64258e; border-color: #a871cd;">
+  <i class="bi bi-arrow-left "></i> 
+</a>
+
+
+</button>
+
+      <h2 class="text-center mb-4">Contact Us</h2>
+      <p class="text-center mb-5">We'd love to hear from you. Fill out the form and we'll get back to you soon.</p>
+
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Your Name</label>
+              <input type="text" class="form-control" id="name" required />
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="email" required />
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="5" required></textarea>
+            </div>
+            <button
+              type="submit"
+              class="btn btn-primary rounded-pill"
+              style="background-color:#64258e; border-color:#64258e;"
+            >
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
